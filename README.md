@@ -2,7 +2,11 @@
 
 ### Aspiring Data Analyst | Python | SQL | Excel | Power BI | AI/ML
 
-I am a B.Tech Artificial Intelligence graduated from QIS College of Engineering and Technology, interested in Data Analytics, Business Intelligence, and Software Development.
+B.Tech in Artificial Intelligence with hands-on project experience in Data Analytics, Business Intelligence, and
+Data Visualization. Skilled in Python, SQL, Microsoft Excel, and Power BI, with practical experience in Data
+Cleaning, Data Preprocessing, Exploratory Data Analysis (EDA), customer segmentation, and sales
+performance analysis. Proficient in Pandas, NumPy, Matplotlib, and Seaborn, with knowledge of PostgreSQL,
+DAX, and Power Query.
 
 I enjoy analyzing data, identifying trends, building interactive dashboards, and developing practical AI-based projects.
 
@@ -18,20 +22,24 @@ I enjoy analyzing data, identifying trends, building interactive dashboards, and
 
 ## 📊 Featured Data Analytics Projects
 
-### 1. Interactive Sales Analysis Dashboard
-Analyzed 31K+ sales records using Excel, data cleaning, EDA, PivotTables, charts, and slicers.
+### 1. Customer Behaviour Dashboard
+Explored customer behaviour and business trends using a dashboard to support data-driven decisions.
 
-[View Project](https://github.com/Varma1369/Interactive-Sales-Analysis-Dashboard-Using-MS-Excel)
+[View Project](https://github.com/Varma1369/Customer-Behaviour-Dashboard)
+
 
 ### 2. Chocolate Sales Analytics Dashboard
 Built an interactive Power BI dashboard to analyze sales, profit, costs, products, and monthly trends.
 
 [View Project](https://github.com/Varma1369/Chocolate-Sales-Analytics-Dashboard-using-Power-BI)
 
-### 3. Customer Behaviour Dashboard
-Explored customer behaviour and business trends using a dashboard to support data-driven decisions.
 
-[View Project](https://github.com/Varma1369/Customer-Behaviour-Dashboard)
+### 3. Interactive Sales Analysis Dashboard
+Analyzed 31K+ sales records using Excel, data cleaning, EDA, PivotTables, charts, and slicers.
+
+[View Project](https://github.com/Varma1369/Interactive-Sales-Analysis-Dashboard-Using-MS-Excel)
+
+
 
 ## 🤖 AI/ML Interests
 
